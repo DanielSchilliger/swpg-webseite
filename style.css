@@ -57,6 +57,11 @@ section[id], article[id] { scroll-margin-top: 80px; }
 .galerie figure { margin: 0; }
 .galerie img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; display: block; }
 .galerie figcaption { font-size: 0.9rem; color: var(--grau); margin-top: 6px; }
+.zeitachse { list-style: none; margin: 16px 0 8px; padding: 0 0 0 20px; border-left: 3px solid var(--logo); }
+.zeitachse li { position: relative; margin-bottom: 16px; }
+.zeitachse li::before { content: ""; position: absolute; left: -28px; top: 6px; width: 13px; height: 13px; border-radius: 50%; background: #fff; border: 3px solid var(--logo); }
+.zeitachse .wann { display: block; color: var(--grau); font-size: 0.9rem; }
+.zeitachse strong { display: block; }
 .ablauf li { margin-bottom: 4px; }
 .abschnitt { padding: 56px 16px; }
 .band { background: var(--gruen-hell); }
